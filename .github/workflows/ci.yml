@@ -1,0 +1,14 @@
+name: Shipping CI
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  ci_cd_common:
+    uses: raghudevopsb87/reusable-github-actions/.github/workflows/ci.yml@main
+    with:
+      component: shipping
+      apptype: java
+
